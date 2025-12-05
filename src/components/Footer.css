@@ -1,0 +1,13 @@
+.footer {
+    font-family: 'Mulish', sans-serif;
+    display: flex;
+    justify-content: center;
+    background: rgb(25, 25, 25);
+    color: #fcfcf3;
+    padding: 16px 20px;
+}
+
+.footer a {
+    text-decoration: none;
+    color: #bebebe;
+}

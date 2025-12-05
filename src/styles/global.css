@@ -1,0 +1,12 @@
+
+.section {
+    height: 100vh;
+    font-family: 'Mulish', sans-serif;
+    overflow-x: hidden;
+}
+
+
+.a-link {
+    text-decoration: none;
+    color: #fcfcf3;
+}

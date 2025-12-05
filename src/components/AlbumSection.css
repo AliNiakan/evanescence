@@ -1,0 +1,99 @@
+.album-section {
+    background-color: #36363f;
+    color: #fcfcf3;
+    padding: 40px 0;
+    text-align: center;
+    overflow-x: hidden;
+}
+
+.album-section-title {
+    font-family: "Playwrite US Trad Guides", cursive;
+    font-size: 3rem;
+    margin-bottom: 55px;
+    letter-spacing: 2px;
+}
+
+.album-section img {
+    width: 95%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    margin: 0 auto;
+    display: block;
+    transition: width ease;
+}
+
+
+.album-information {
+    margin-top: 15px;
+}
+
+.album-title {
+    font-size: 1.8rem;
+    font-family: "Playwrite US Trad Guides", cursive;
+    font-weight: 200;
+    padding: 20px;
+    letter-spacing: 5px;
+}
+
+.album-year-tracks {
+    font-size: 1rem;
+    opacity: 0.8;
+    margin-top: 5px;
+}
+
+.track-list {
+    margin-top: 15px;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+
+.track-list ul {
+    display: flex;
+    gap: 20px;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+.track-list li {
+    font-size: 1rem;
+    opacity: 0;
+    animation: fadeIn 0.5s ease forwards;
+    animation-delay: calc(0.1s * var(--index));
+}
+
+.fade-animation {
+    animation: fadeIn 0.5s ease-in forwards;
+}
+
+@keyframes fadeIn {
+    0% {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+@media (max-width: 768px) {
+    .album-section {
+        padding: 30px 0;
+        align-items: start;
+    }
+
+    .album-section img {
+        max-width: 250px;
+    }
+
+    .track-list ul {
+        flex-direction: column;
+    }
+
+
+}
