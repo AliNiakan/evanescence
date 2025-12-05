@@ -1,4 +1,4 @@
-import React, { useEffect, useRef } from 'react'
+import { useEffect, useRef } from 'react'
 import './AboutSection.css'
 
 const AboutSection = () => {
@@ -47,9 +47,9 @@ const AboutSection = () => {
             </div>
 
             <div className='add-img-container' ref={addImagesRef}>
-                    <img src="/addImages/EV2_THEOPENDOOR_1800X1200.webp" alt="Evanescence Band" />
-                    <img src="/addImages/EV4_FALLEN_1200X1200.webp" alt="Evanescence Band" />
-                    <img src="/addImages/EV9_FALLEN_1800X1200.webp" alt="Evanescence Band" />
+                    <img src="addImages/EV2_THEOPENDOOR_1800X1200.webp" alt="Evanescence Band" />
+                    <img src="addImages/EV4_FALLEN_1200X1200.webp" alt="Evanescence Band" />
+                    <img src="addImages/EV9_FALLEN_1800X1200.webp" alt="Evanescence Band" />
             </div>
 
         </div>

@@ -26,7 +26,7 @@ const AlbumSection = () => {
         'My Last Breath',
         'Whisper'
       ],
-      imageUrl: '/albumImages/fallen.jpeg',
+      imageUrl: 'albumImages/fallen.jpeg',
       albumUrl: 'https://open.spotify.com/album/02w1xMzzdF2OJxTeh1basm'
     },
     {
@@ -49,7 +49,7 @@ const AlbumSection = () => {
         'Whisper',
         'Missing'
       ],
-      imageUrl: '/albumImages/anywhere.jpeg',
+      imageUrl: 'albumImages/anywhere.jpeg',
       albumUrl: 'https://open.spotify.com/album/5SpQ4sf9sXFWHgUKYCZSDF'
     },
     {
@@ -70,7 +70,7 @@ const AlbumSection = () => {
         'Yeah Right',
         'Metaphora'
       ],
-      imageUrl: '/albumImages/bitter.png',
+      imageUrl: 'albumImages/bitter.png',
       albumUrl: 'https://open.spotify.com/album/1Z6rvvQMOMZw2DgyF4CQ9t'
     },
     {
@@ -91,7 +91,7 @@ const AlbumSection = () => {
         'Secret Door',
         'Lost Whispers'
       ],
-      imageUrl: '/albumImages/lost.jpg',
+      imageUrl: 'albumImages/lost.jpg',
       albumUrl: 'https://open.spotify.com/album/55VNOaV0zcQqGSrjOBHKVG'
     },
     {
@@ -113,7 +113,7 @@ const AlbumSection = () => {
         'All That I\'m Living For',
         'Good Enough'
       ],
-      imageUrl: '/albumImages/opendoor.jpg',
+      imageUrl: 'albumImages/opendoor.jpg',
       albumUrl: 'https://open.spotify.com/album/3lFQ9ihSNR5YD0yi0yTzdC'
     },
     {
@@ -138,7 +138,7 @@ const AlbumSection = () => {
         'The End of the Dream',
         'Imperfection'
       ],
-      imageUrl: '/albumImages/syn.jpg',
+      imageUrl: 'albumImages/syn.jpg',
       albumUrl: 'https://open.spotify.com/album/3kGK5hw7ldSXMOg8tTwHJK'
     },
     {
@@ -159,7 +159,7 @@ const AlbumSection = () => {
         'Erase This',
         'The Only Time'
       ],
-      imageUrl: '/albumImages/self.jpg',
+      imageUrl: 'albumImages/self.jpg',
       albumUrl: 'https://open.spotify.com/album/3U85Q4GtR0I3VwgDOKHttO'
     },
     {
@@ -186,7 +186,7 @@ const AlbumSection = () => {
         'Good Enough',
         'Swimming Home'
       ],
-      imageUrl: '/albumImages/synlive.jpg',
+      imageUrl: 'albumImages/synlive.jpg',
       albumUrl: 'https://open.spotify.com/album/12NBjimNnuWAP0OXIlwyrZ'
     },
     {
@@ -212,7 +212,7 @@ const AlbumSection = () => {
         'My Immortal (Strings Version)',
         'Bring Me To Life (Demo 2002)'
       ],
-      imageUrl: '/albumImages/fallendeluxe.jpg',
+      imageUrl: 'albumImages/fallendeluxe.jpg',
       albumUrl: 'https://open.spotify.com/album/1l60K3wSsZjJDfeAvnkZw5'
     },
   ];
